@@ -1,13 +1,15 @@
-type day = Day00
+type day = Day00 | Day01
 
 let day_from_argument (day : string) : (day, string) result =
   try
     match int_of_string_opt day with
     | Some 0 -> Ok Day00
+    | Some 1 -> Ok Day01
     | Some _ | None -> Error ("unknown day " ^ day)
   with Sys_error message -> Error message
 
-let day_to_string (day : day) : string = match day with Day00 -> "00.txt"
+let day_to_string (day : day) : string =
+  match day with Day00 -> "00.txt" | Day01 -> "01.txt"
 
 let load_day_input (day : day) : (string, string) result =
   let file_name = "../input/" ^ day_to_string day in
