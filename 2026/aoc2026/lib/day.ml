@@ -1,0 +1,15 @@
+type day = Day00
+
+let day_from_argument (day : string) : (day, string) result =
+  try
+    match int_of_string_opt day with
+    | Some 0 -> Ok Day00
+    | Some _ | None -> Error ("unknown day " ^ day)
+  with Sys_error message -> Error message
+
+let day_to_string (day : day) : string = match day with Day00 -> "00.txt"
+
+let load_day_input (day : day) : (string, string) result =
+  let file_name = "../input/" ^ day_to_string day in
+  try Ok (In_channel.with_open_text file_name In_channel.input_all)
+  with Sys_error message -> Error message

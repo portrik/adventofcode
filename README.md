@@ -2,6 +2,10 @@
 
 If you hate easy and elegant solutions to problems, these solutions are just the thing for you.
 
+## 2026 [![2026 Tests](https://github.com/portrik/adventofcode/actions/workflows/2026.yaml/badge.svg)](https://github.com/portrik/adventofcode/actions/workflows/2026.yaml)
+
+Trying OCaml to LARP as a JaneStreet developer.
+
 ## 2025 [![2025 Tests](https://github.com/portrik/adventofcode/actions/workflows/2025.yaml/badge.svg)](https://github.com/portrik/adventofcode/actions/workflows/2025.yaml)
 
 Going rusty once again. Maybe the shorter month will force me to finally learn it.

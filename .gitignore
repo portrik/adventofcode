@@ -82,3 +82,5 @@ nimblecache/
 htmldocs/
 **/outputGotten.txt
 **/testresults
+
+**/input/**
