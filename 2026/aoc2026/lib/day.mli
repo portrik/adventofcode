@@ -1,4 +1,4 @@
-type day = Day00 | Day01
+type day = Day00 | Day01 | Day02
 
 val day_from_argument : string -> (day, string) result
 val day_to_string : day -> string

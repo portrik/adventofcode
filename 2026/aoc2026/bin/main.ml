@@ -1,6 +1,7 @@
 module Day = Aoc2026.Day
 module Day00 = Aoc2026.Solutions.Day00
 module Day01 = Aoc2026.Solutions.Day01
+module Day02 = Aoc2026.Solutions.Day02
 
 let ( let* ) = Result.bind
 
@@ -19,7 +20,8 @@ let () =
     | Ok (day, day_input) -> (
         match day with
         | Day00 -> Day00.solve day_input
-        | Day01 -> Day01.solve day_input)
+        | Day01 -> Day01.solve day_input
+        | Day02 -> Day02.solve day_input)
     | Error message ->
         prerr_endline message;
         exit 1
