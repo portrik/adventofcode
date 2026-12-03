@@ -1,0 +1,10 @@
+{
+  "lsp": {
+    "ocamllsp": {
+      "binary": {
+        "path": "/opt/homebrew/bin/mise",
+        "arguments": ["exec", "--", "opam", "exec", "--", "ocamllsp"]
+      }
+    }
+  }
+}

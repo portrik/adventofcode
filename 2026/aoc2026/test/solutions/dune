@@ -5,3 +5,7 @@
 (test
  (name test_day02)
  (libraries aoc2026))
+
+(test
+ (name test_day03)
+ (libraries aoc2026))

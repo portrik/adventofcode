@@ -2,6 +2,7 @@ module Day = Aoc2026.Day
 module Day00 = Aoc2026.Solutions.Day00
 module Day01 = Aoc2026.Solutions.Day01
 module Day02 = Aoc2026.Solutions.Day02
+module Day03 = Aoc2026.Solutions.Day03
 
 let ( let* ) = Result.bind
 
@@ -21,7 +22,8 @@ let () =
         match day with
         | Day00 -> Day00.solve day_input
         | Day01 -> Day01.solve day_input
-        | Day02 -> Day02.solve day_input)
+        | Day02 -> Day02.solve day_input
+        | Day03 -> Day03.solve day_input)
     | Error message ->
         prerr_endline message;
         exit 1

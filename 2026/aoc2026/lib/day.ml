@@ -1,4 +1,4 @@
-type day = Day00 | Day01 | Day02
+type day = Day00 | Day01 | Day02 | Day03
 
 let day_from_argument (day : string) : (day, string) result =
   try
@@ -6,11 +6,16 @@ let day_from_argument (day : string) : (day, string) result =
     | Some 0 -> Ok Day00
     | Some 1 -> Ok Day01
     | Some 2 -> Ok Day02
+    | Some 3 -> Ok Day03
     | Some _ | None -> Error ("unknown day " ^ day)
   with Sys_error message -> Error message
 
 let day_to_string (day : day) : string =
-  match day with Day00 -> "00.txt" | Day01 -> "01.txt" | Day02 -> "02.txt"
+  match day with
+  | Day00 -> "00.txt"
+  | Day01 -> "01.txt"
+  | Day02 -> "02.txt"
+  | Day03 -> "03.txt"
 
 let load_day_input (day : day) : (string, string) result =
   let file_name = "../input/" ^ day_to_string day in
