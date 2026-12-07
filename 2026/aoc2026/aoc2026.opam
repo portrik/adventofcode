@@ -12,6 +12,7 @@ bug-reports: "https://github.com/username/reponame/issues"
 depends: [
   "dune" {>= "3.25"}
   "ocaml"
+  "re"
   "odoc" {with-doc}
 ]
 build: [

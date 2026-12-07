@@ -19,7 +19,7 @@
  (name aoc2026)
  (synopsis "A short synopsis")
  (description "A longer description")
- (depends ocaml)
+ (depends ocaml re)
  (tags
   ("add topics" "to describe" your project)))
 
