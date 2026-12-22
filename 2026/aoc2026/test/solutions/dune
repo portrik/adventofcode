@@ -11,5 +11,9 @@
  (libraries aoc2026))
 
 (test
+ (name test_day04)
+ (libraries aoc2026))
+
+(test
  (name test_day07)
  (libraries aoc2026))

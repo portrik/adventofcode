@@ -3,6 +3,7 @@ module Day00 = Aoc2026.Solutions.Day00
 module Day01 = Aoc2026.Solutions.Day01
 module Day02 = Aoc2026.Solutions.Day02
 module Day03 = Aoc2026.Solutions.Day03
+module Day04 = Aoc2026.Solutions.Day04
 module Day07 = Aoc2026.Solutions.Day07
 
 let ( let* ) = Result.bind
@@ -25,6 +26,7 @@ let () =
         | Day01 -> Day01.solve day_input
         | Day02 -> Day02.solve day_input
         | Day03 -> Day03.solve day_input
+        | Day04 -> Day04.solve day_input
         | Day07 -> Day07.solve day_input)
     | Error message ->
         prerr_endline message;
