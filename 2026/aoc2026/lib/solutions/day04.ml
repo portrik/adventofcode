@@ -84,7 +84,10 @@ let solve_first (barcodes : barcode list) : int =
     (fun total barcode -> total + shortest_pattern barcode [ List.hd barcode ])
     0 barcodes
 
-let solve_second (barcodes : barcode list) : int = 0
+(* Extremely inefficient, takes ~40 minutes on M4 Pro Mac *)
+let solve_second (barcodes : barcode list) : int =
+  let barcode = List.concat barcodes in
+  shortest_pattern barcode [ List.hd barcode ]
 
 let solve (input : string) : string * string =
   let barcodes = input_to_barcodes input in
